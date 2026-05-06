@@ -1,0 +1,68 @@
+body {
+    margin: o;
+    height: 3000px;
+    padding-top: 60px;
+    padding-left: 95px;
+    padding-right: 25px;
+    background-color: rgb(248, 248, 248);
+
+}
+
+.maingrid {
+    column-gap: 20px;
+    row-gap: 40px;
+}
+
+.channel {
+    width: 40px;
+    border-radius: 50px;
+}
+
+.image {
+    width: 500px;
+    height: 500px;
+    margin-style: solid;
+}
+
+.videotime {
+    background-color: black;
+    color: white;
+    position: absolute;
+    bottom: 8px;
+    right: 5px;
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-bottom: 4px;
+    padding-top: 4px;
+    border-radius: 3px;
+}
+
+.sideicon {
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 5px;
+    cursor: pointer;
+}
+
+.sideicon:hover {
+    background-color: rgb(235, 235, 235);
+    height: 76px;
+
+}
+
+.sideicon img {
+    height: 25px;
+    margin-bottom: 4px;
+}
+
+.sideicon div {
+    font-size: 10px;
+}
+
+.all {
+    display: inline-block;
+    margin-right: 50px;
+}

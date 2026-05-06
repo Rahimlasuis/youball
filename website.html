@@ -1,0 +1,39 @@
+<style>
+    .stretch {
+        background-color: rgb(56, 167, 12);
+        color: black;
+        border: none;
+        border-radius: 5px;
+        height: 40px;
+        width: 100px;
+        transition: height 0.5s, width 0.5s, opacity 0.5s;
+    }
+
+    .stretch:hover {
+        height: 50px;
+        width: 130px;
+        opacity: 0.8;
+    }
+
+    .shadow {
+        background-color: rgb(56, 167, 12);
+        color: white;
+        border: none;
+        border-radius: 5px;
+        height: 40px;
+        width: 100px;
+
+        transition: box-shadow 0.15s;
+    }
+
+    .shadow:active {
+        box-shadow: 8px 8px 16px rgba(0, 0, 0, 0.4);
+    }
+</style>
+
+<button class="stretch">
+    Stretch
+</button>
+<button class="shadow">
+    Shadow
+</button>

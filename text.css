@@ -1,0 +1,28 @@
+p {
+    font-family: Arial;
+}
+
+.a {
+    text-decoration: solid;
+    color: rgb(0, 0, 0);
+    margin-bottom: 2px;
+}
+
+.b {
+    color: grey;
+    margin-top: 0px;
+}
+
+.c {
+    width: 250px;
+}
+
+.d {
+    background-color: green;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 5px;
+    padding-right: 5px;
+    width: 80px;
+}
